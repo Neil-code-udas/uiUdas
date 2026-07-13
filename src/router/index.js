@@ -1,40 +1,38 @@
 import Vue from 'vue'
 import VueRouter from 'vue-router'
-import HomeView from '../views/HomeView.vue'
-import CrudTable from '@/views/CrudTable/index'
-// 导入台账页面组件
-import AccountLedger from '@/views/AccountLedger.vue'
 
 Vue.use(VueRouter)
 
 const routes = [
-  // 根路径直接重定向到台账页面
-  {
-    path: '/',
-    redirect: '/accountLedger'
+   {
+    path: '/material',
+    name: 'Material',
+    component: () => import('@/views/Material/Material.vue')
+  },
+    {
+    path: '/teacher',
+    name: 'Teacher',
+    component: () => import('@/views/Teacher/Teacher.vue')
   },
   {
-    path: '/home',
-    name: 'home',
-    component: HomeView
+    path: '/pairCreate',
+    name: 'PairCreate',
+    component: () => import('@/views/Teacher/PairCreate.vue')
   },
-  // CRUD表格页面
   {
-    path: '/crudTable',
-    name: 'CrudTable',
-    component: CrudTable
+    path: '/pairList',
+    name: 'PairList',
+    component: () => import('@/views/Teacher/PairList.vue')
   },
-  // 俱乐部收支台账页面（修正绑定组件）
   {
-    path: '/accountLedger',
-    name: 'AccountLedger',
-    component: AccountLedger
+    path: '/pairWorkbench',
+    name: 'PairWorkbench',
+    component: () => import('@/views/Teacher/PairWorkbench.vue')
   }
 ]
 
 const router = new VueRouter({
   mode: 'hash',
-  base: process.env.BASE_URL,
   routes
 })
 
