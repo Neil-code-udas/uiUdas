@@ -4,6 +4,11 @@ import VueRouter from 'vue-router'
 Vue.use(VueRouter)
 
 const routes = [
+  {
+      path: '/cynBasic',
+      name: 'cynBasic11',
+      component: () => import('@/views/cynVue/cynBasic.vue')
+    },
    {
     path: '/material',
     name: 'Material',

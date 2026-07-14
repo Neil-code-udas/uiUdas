@@ -7,9 +7,10 @@ module.exports = defineConfig({
         target: 'http://localhost:8081', // 后端服务端口
         changeOrigin: true, // 开启跨域模拟
         pathRewrite: {
-          '^/api': '/api' // 请求路径不变
+          '^/api': '/' // 请求路径不变
         }
       }
     }
+    
   }
 })

@@ -1,8 +1,8 @@
 
 <template>
   <div id="app">
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
+    <!-- <router-link to="/">Home</router-link> |
+    <router-link to="/about">About</router-link> -->
     <router-view /> <!-- 必须存在，页面才会挂载 -->
   </div>
 </template>
